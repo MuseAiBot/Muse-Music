@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-Music&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-Music banner" />
+# Muse-Music
+> MUSE/TUNES Creator Pack 1 — a local landing page and original kids-music pack with 5 tunes and 15 MP3 cuts.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 <img width="1283" height="690" alt="Screenshot 2026-11-15 171457" src="https://github.com/user-attachments/assets/3614ec64-eb42-47b1-9c34-975bf8efd896" />
 
 <img width="1442" height="871" alt="Screenshot 2026-11-15 172425" src="https://github.com/user-attachments/assets/8e0b1899-c012-40e2-9168-903dceba9597" />
