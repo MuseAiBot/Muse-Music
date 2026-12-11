@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-Music, please cite it as below."
+type: software
+title: Muse-Music
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MUSE/TUNES Creator Pack 1 — a local landing page and original kids-music pack with 5 tunes and 15 MP3 cuts."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-Music"
+url: "https://museaibot.github.io/Muse-Music/"
+license: MIT
+keywords:
+  - kids
+  - landing-page
+  - muse-ai
+  - museai
+  - music
+  - museaiagent
+  - museaiagentic
+  - museaiagents

@@ -1,5 +1,7 @@
 <div align="center">
 # Muse-Music
+
+![Muse-Music](assets/hero.svg)
 > MUSE/TUNES Creator Pack 1 — a local landing page and original kids-music pack with 5 tunes and 15 MP3 cuts.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
